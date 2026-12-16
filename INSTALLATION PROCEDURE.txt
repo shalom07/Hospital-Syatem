@@ -1,0 +1,9 @@
+----TO OPEN THE APPLICATION, FOLLOW THE SPECIFIFED PATH BELOW----
+
+"bin\Release\net8.0-windows\WinFormsApp1.exe"
+
+1. Open the bin folder
+2. Open the Release folder
+3. Open the net8.0-windows
+	You will find an executable Windows form
+4. Open the executable WinFormsApp1.exe
